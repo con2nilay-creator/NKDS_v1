@@ -42,6 +42,43 @@
   @keyframes marqueeScroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   #back-top { opacity: 0; pointer-events: none; transform: translateY(16px); transition: opacity 0.35s ease, transform 0.35s ease; }
   #back-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+  #about { overflow-x: clip; }
+  @media (max-width: 1100px) {
+    #nk-nav { padding: 14px 24px !important; }
+    #nk-nav > div { gap: 20px !important; }
+  }
+  @media (max-width: 900px) {
+    #nk-nav .nav-link { display: none !important; }
+    #services, #work, #about { padding: 80px 24px !important; }
+    #process { padding: 80px 24px !important; }
+    #contact { padding: 70px 24px 90px !important; }
+    #services > div:last-child { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 20px !important; }
+    #about > div { grid-template-columns: 1fr !important; gap: 36px !important; }
+    #contact > div { padding: 56px 28px !important; }
+    footer { padding: 28px 24px !important; justify-content: center !important; text-align: center; }
+  }
+  @media (max-width: 600px) {
+    #nk-nav { padding: 10px 14px !important; }
+    #nk-nav > a { gap: 8px !important; }
+    #nk-nav > a > img { width: 34px !important; height: 34px !important; }
+    #nk-nav > a > span { font-size: 15px !important; }
+    #nk-nav > div > a:last-child { padding: 9px 12px !important; font-size: 0 !important; }
+    #nk-nav > div > a:last-child::after { content: "Free Consultation"; font-size: 12.5px; }
+    #top { padding: 120px 20px 70px !important; }
+    #top > p { font-size: 17px !important; }
+    #top > div:nth-of-type(2) a { padding: 15px 26px !important; font-size: 16px !important; }
+    #top > div:last-child { gap: 28px !important; margin-top: 56px !important; }
+    #services, #work, #process, #about { padding: 64px 20px !important; }
+    #contact { padding: 56px 16px 80px !important; }
+    #services > div:last-child, #work > div:last-child { grid-template-columns: 1fr !important; }
+    #services > div:first-child, #work > div:first-child, #process > div > div:first-child { margin-bottom: 40px !important; }
+    #services h2, #work h2, #process h2, #about h2, #contact h2 { font-size: 32px !important; }
+    #services > div:last-child > div { padding: 30px 24px !important; }
+    #about > div > div:last-child { min-height: 320px !important; transform: scale(0.8); }
+    #contact > div { padding: 44px 20px !important; border-radius: 24px !important; }
+    #contact > div a { padding: 15px 22px !important; font-size: 15px !important; }
+    #back-top { bottom: 16px !important; right: 16px !important; width: 44px !important; height: 44px !important; }
+  }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
 </style>
 <template id="__bundler_thumbnail">
